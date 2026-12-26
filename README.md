@@ -1,14 +1,21 @@
 # Django REST API Workshop - SkillBoost Event
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Django 5](https://img.shields.io/badge/Django%205-092E20?logo=django&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 A simple Django REST Framework project for learning API development.
 
 ## Project Overview
 
-This project demonstrates building a RESTful API using Django and Django REST Framework. It includes a Todo application with full CRUD operations.
+This project demonstrates building a RESTful API using Django and Django REST Framework. It includes a user API with JWT authentication, and the project and task models to build on during the workshop.
+
+The complete version, with permissions and interactive documentation, is in [django-workshop](https://github.com/aachraf94/django-workshop).
 
 ## Features
 
-- ✅ Todo CRUD operations
+- ✅ CRUD operations on users
+- 🗂️ Project and task models, ready to be exposed
 - 🔐 User authentication
 - 📝 RESTful API endpoints
 - 🎯 Django REST Framework integration
@@ -18,8 +25,8 @@ This project demonstrates building a RESTful API using Django and Django REST Fr
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/aachraf94/django-workshop.git
-   cd django_rest
+   git clone https://github.com/aachraf94/django-workshop-simple-code.git
+   cd django-workshop-simple-code
    ```
 
 2. **Create a virtual environment**
@@ -88,4 +95,4 @@ Learn how to:
 
 ## License
 
-This project is for educational purposes as part of the SkillBoost Event workshop.
+[MIT](LICENSE). This project is for educational purposes as part of the SkillBoost Event workshop.
